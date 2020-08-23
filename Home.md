@@ -9,7 +9,7 @@ For samples/demos please see - [Demos Projects](https://github.com/chromelyapps/
 
 `Full wiki - coming soon!`
 
-[Chromely Getting Started](https://github.com/chromelyapps/Chromely/wiki) applies to Chromely CefSharp but you can find more info on [Chromely CefSharp Usages]()
+[Chromely Getting Started](https://github.com/chromelyapps/Chromely/wiki) applies to Chromely CefSharp but you can find more info on [Chromely CefSharp Usages](https://github.com/chromelyapps/CefSharp/wiki/Chromely-CefSharp-Usages)
 
 
 Looking for the old documentation? View the [Legacy Wiki](https://github.com/chromelyapps/Chromely.Legacy/wiki).
